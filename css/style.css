@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+
+
+body {
+    background-color: bisque;
+    font-family: "Playfair" "bold", sans-serif;
+}
+img { 
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%; 
+    object-fit:cover;
+
+}
+h3 {
+    color: #042B4E;
+    font-family: "Playfair", sans-serif;
+    text-align: center;
+
+}
+#iam {
+    color: #D6DFE9;
+
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+    text-align: center;
+    width: 300px;
+    margin: 20px auto;
+}
+table {
+    background-color: #a9a9a9;
+    border: 1px solid #a9a9a9;
+    width: 600px;
+    margin: 20px auto;
+
+}
+
+td {
+    border: 1px solid;
+    text-align: center;
+}
+#figma {
+    color: aqua;
+}
+#HTML {
+    color: aliceblue;
+}
+
+p {
+    text-align: center;
+}
+a {
+    display: block;
+    width: 200px;
+    text-decoration: none;
+    margin: 20px auto;
+    text-align: center;
+
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    width: 200px;
+    height: 10px;
+    background-color: #042B4E;
+    border-radius: 7px;
+
+}
+#logo {
+    font-size: 32px;
+}
